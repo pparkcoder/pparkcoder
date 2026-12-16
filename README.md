@@ -13,10 +13,10 @@
 
 ## 📚 TIL
 <!-- BLOG-POST-LIST:START -->
+- [[studyhub] Docker 3 - Flyway로 DB 스키마 마이그레이션 관리](https://pparkcoder.tistory.com/126)
 - [[studyhub] Docker 2 - 운영 프로필 분리와 헬스 체크 추가](https://pparkcoder.tistory.com/125)
 - [[studyhub] Docker 1 - 이미지로 빌드해 컨테이너로 실행하기](https://pparkcoder.tistory.com/124)
 - [[studyhub] 카페 검색 캐시 미적중 개선](https://pparkcoder.tistory.com/123)
 - [[studyhub] 성능 측정 4 - AI 검색 응답 시간 측정 (Claude 호출, 조건 캐시, 대체 경로)](https://pparkcoder.tistory.com/122)
-- [[studyhub] 성능 측정 3 - 동시 예약 측정과 중복 예약 문제 개선](https://pparkcoder.tistory.com/121)
 <!-- BLOG-POST-LIST:END -->
 
