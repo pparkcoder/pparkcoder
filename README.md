@@ -13,10 +13,10 @@
 
 ## 📚 TIL
 <!-- BLOG-POST-LIST:START -->
+- [[studyhub] AWS(EC2)에 애플리케이션 수동 배포하기](https://pparkcoder.tistory.com/130)
+- [[studyhub] AWS(EC2, RDS) 구성](https://pparkcoder.tistory.com/128)
 - [[studyhub] Docker 3 - Flyway로 DB 스키마 마이그레이션 관리](https://pparkcoder.tistory.com/126)
 - [[studyhub] Docker 2 - 운영 프로필 분리와 헬스 체크 추가](https://pparkcoder.tistory.com/125)
 - [[studyhub] Docker 1 - 이미지로 빌드해 컨테이너로 실행하기](https://pparkcoder.tistory.com/124)
-- [[studyhub] 카페 검색 캐시 미적중 개선](https://pparkcoder.tistory.com/123)
-- [[studyhub] 성능 측정 4 - AI 검색 응답 시간 측정 (Claude 호출, 조건 캐시, 대체 경로)](https://pparkcoder.tistory.com/122)
 <!-- BLOG-POST-LIST:END -->
 
