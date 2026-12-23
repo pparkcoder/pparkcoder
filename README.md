@@ -13,10 +13,10 @@
 
 ## 📚 TIL
 <!-- BLOG-POST-LIST:START -->
+- [[studyhub] AWS 4 - 이전 CI/CD 방식과 비교](https://pparkcoder.tistory.com/132)
 - [[studyhub] AWS 3 - GitHub Actions로 CI/CD 구성하기](https://pparkcoder.tistory.com/131)
 - [[studyhub] AWS 2 - EC2에 애플리케이션 수동 배포하기](https://pparkcoder.tistory.com/130)
 - [[studyhub] AWS 1 - EC2, RDS 구성하기](https://pparkcoder.tistory.com/128)
 - [[studyhub] Docker 3 - Flyway로 DB 스키마 마이그레이션 관리](https://pparkcoder.tistory.com/126)
-- [[studyhub] Docker 2 - 운영 프로필 분리와 헬스 체크 추가](https://pparkcoder.tistory.com/125)
 <!-- BLOG-POST-LIST:END -->
 
